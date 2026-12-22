@@ -192,6 +192,7 @@ section {
 
 main section img {
   display: block;
+  width: auto;
   height: auto;
   max-height: 15cm;
 }
