@@ -190,6 +190,99 @@ section {
   display: block;
 }
 
+.graduation-photo,
+.tourist-guide-photo {
+  display: block;
+  margin: 1rem auto 0;
+}
+
+.workshop-gallery,
+.improv-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Trim 189px from the top and 76px from the bottom. */
+.workshop-teal {
+  width: min(100%, calc(420px * 852 / 1581));
+  aspect-ratio: 852 / 1581;
+  overflow: hidden;
+}
+
+.workshop-teal img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: translateY(calc(-100% * 189 / 1846));
+}
+
+/* Trim 189px from each side, 302px from the top and 378px from the bottom. */
+.workshop-portrait {
+  width: min(100%, calc(420px * 474 / 1166));
+  aspect-ratio: 474 / 1166;
+  overflow: hidden;
+  position: relative;
+}
+
+.workshop-portrait img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, calc(-100% * 302 / 1846));
+  width: calc(100% * 852 / 474);
+  max-width: none;
+  height: auto;
+}
+
+.improv-photo {
+  height: 420px;
+  max-width: 100%;
+  aspect-ratio: 903 / 2071;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Trim 1362px top, 567px right, 567px bottom and 378px left. */
+.improv-photo img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(calc(-100% * 378 / 1848), calc(-100% * 1362 / 4000));
+  width: calc(100% * 1848 / 903);
+  max-width: none;
+}
+
+/* Bottom offsets are measured in pixels of the original photo. */
+.improv-gesture img,
+.improv-scene img {
+  inset: auto auto 0 0;
+  transform: translate(calc(-100% * var(--crop-left) / 1848), calc(100% * var(--crop-bottom) / 4000));
+}
+
+.improv-gesture {
+  --crop-left: 680;
+  --crop-bottom: 945;
+  aspect-ratio: 525 / 1354;
+}
+
+.improv-gesture img {
+  width: calc(100% * 1848 / 525);
+}
+
+.improv-scene {
+  --crop-left: 529;
+  --crop-bottom: 643;
+  aspect-ratio: 600 / 1354;
+}
+
+.improv-scene img {
+  width: calc(100% * 1848 / 600);
+}
+
 .timeline-content {
   border: 1px solid var(--border);
   border-radius: 14px;
