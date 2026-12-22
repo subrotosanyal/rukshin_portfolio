@@ -190,16 +190,19 @@ section {
   display: block;
 }
 
-main section img {
+main img {
   display: block;
   width: auto;
   height: auto;
   max-height: 15cm;
 }
 
-main section .graduation-photo,
-main section .tourist-guide-photo {
+main img.is-landscape {
   max-height: 8cm;
+}
+
+.graduation-photo,
+.tourist-guide-photo {
   margin: 1rem auto 0;
 }
 

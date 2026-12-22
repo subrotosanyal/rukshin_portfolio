@@ -7,7 +7,7 @@
     <link rel="icon" type="image/png" href="images/avatar.png" />
     <link rel="apple-touch-icon" href="images/avatar.png" />
     <meta name="description" content="Personal website of Rukshin Sanyal" />
-    <link rel="stylesheet" href="styles.css?v=gallery-5" />
+    <link rel="stylesheet" href="styles.css?v=gallery-6" />
   </head>
 
   <body id="top">
@@ -311,6 +311,16 @@
 
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
+
+      function updateOrientation(img) {
+        img.classList.toggle("is-landscape", img.naturalWidth > img.naturalHeight);
+      }
+
+      const main = document.querySelector("main");
+      main.addEventListener("load", (event) => {
+        if (event.target instanceof HTMLImageElement) updateOrientation(event.target);
+      }, true);
+      main.querySelectorAll("img").forEach(updateOrientation);
     </script>
     <a class="back-to-top" href="#top" aria-label="Back to top">Back to Top</a>
   </body>
