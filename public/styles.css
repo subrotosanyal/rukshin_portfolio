@@ -197,8 +197,9 @@ main section img {
   max-height: 15cm;
 }
 
-.graduation-photo,
-.tourist-guide-photo {
+main section .graduation-photo,
+main section .tourist-guide-photo {
+  max-height: 8cm;
   margin: 1rem auto 0;
 }
 
