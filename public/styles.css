@@ -190,9 +190,14 @@ section {
   display: block;
 }
 
+main section img {
+  display: block;
+  height: auto;
+  max-height: 15cm;
+}
+
 .graduation-photo,
 .tourist-guide-photo {
-  display: block;
   margin: 1rem auto 0;
 }
 
@@ -204,15 +209,6 @@ section {
   align-items: flex-start;
   gap: 1rem;
   margin-top: 1rem;
-}
-
-.workshop-gallery img,
-.improv-gallery img {
-  display: block;
-  width: auto;
-  height: 10cm;
-  max-width: 100%;
-  object-fit: contain;
 }
 
 .timeline-content {
